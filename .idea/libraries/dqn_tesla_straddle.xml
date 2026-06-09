@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="dqn_tesla_straddle">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/artifacts/straddle_rl/20260330_133450/dqn_tesla_straddle.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

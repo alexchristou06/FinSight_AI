@@ -1,0 +1,12 @@
+MULTI-TICKER MERGED DATASET REPORT
+
+TSLA: rl_rows=2766, rl_columns=68, dates=2015-01-02..2025-12-31, path=outputs\multi_ticker_merged\tsla_merged_features_rl.csv
+BA: rl_rows=2766, rl_columns=68, dates=2015-01-02..2025-12-31, path=outputs\multi_ticker_merged\ba_merged_features_rl.csv
+WMT: rl_rows=2766, rl_columns=68, dates=2015-01-02..2025-12-31, path=outputs\multi_ticker_merged\wmt_merged_features_rl.csv
+XOM: rl_rows=2766, rl_columns=68, dates=2015-01-02..2025-12-31, path=outputs\multi_ticker_merged\xom_merged_features_rl.csv
+
+SANITY CHECKS:
+TSLA | rows=2766 | cols=68 | missing_required=[] | same_columns_as_reference=True | numeric_nan=0 | numeric_inf=0 | loader_ok split_sizes={'train': 1258, 'validation': 253, 'test': 252}
+BA | rows=2766 | cols=68 | missing_required=[] | same_columns_as_reference=True | numeric_nan=0 | numeric_inf=0 | loader_ok split_sizes={'train': 1258, 'validation': 253, 'test': 252}
+WMT | rows=2766 | cols=68 | missing_required=[] | same_columns_as_reference=True | numeric_nan=0 | numeric_inf=0 | loader_ok split_sizes={'train': 1258, 'validation': 253, 'test': 252}
+XOM | rows=2766 | cols=68 | missing_required=[] | same_columns_as_reference=True | numeric_nan=0 | numeric_inf=0 | loader_ok split_sizes={'train': 1258, 'validation': 253, 'test': 252}

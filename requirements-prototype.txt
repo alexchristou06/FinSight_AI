@@ -1,0 +1,34 @@
+# Prototype dependencies for supervised comparison demo
+# Install with: pip install -r requirements-prototype.txt
+
+# Core data science
+numpy>=1.20.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+joblib>=1.0.0
+
+# Data formats
+pyarrow>=6.0.0
+
+# Financial data
+yfinance>=0.1.0
+
+# News processing
+datasets>=2.0.0
+lxml>=4.6.0
+
+# ML models (for news pipeline)
+torch>=1.9.0
+transformers>=4.0.0
+sentencepiece>=0.1.96
+
+# RL dependencies (for existing straddle_rl compatibility)
+gymnasium>=0.26.0
+
+# Optional but useful for numerical features
+# TA-Lib is optional - fallback implementations exist
+# ta-lib>=0.4.0
+
+# Development
+pytest>=7.0.0

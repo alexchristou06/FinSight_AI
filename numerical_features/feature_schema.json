@@ -1,0 +1,166 @@
+{
+  "features": [
+    {
+      "name": "ret_1d",
+      "definition": "Log return: ln(P_t / P_{t-1})",
+      "window": "1 day",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "ret_5d",
+      "definition": "Log return over 5 days",
+      "window": "5 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "ret_21d",
+      "definition": "Log return over 21 days",
+      "window": "21 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "ema_gap_10",
+      "definition": "(P_t - EMA_10) / P_t",
+      "window": "10 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "ema_gap_20",
+      "definition": "(P_t - EMA_20) / P_t",
+      "window": "20 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "ema_gap_50",
+      "definition": "(P_t - EMA_50) / P_t",
+      "window": "50 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "rsi_14",
+      "definition": "Relative Strength Index (RSI)",
+      "window": "14 days",
+      "normalization": "min-max normalization to [0, 1]"
+    },
+    {
+      "name": "bb_pctb",
+      "definition": "Bollinger %B",
+      "window": "20 days",
+      "normalization": "already bounded [0, 1]"
+    },
+    {
+      "name": "rv_5d",
+      "definition": "Realized volatility (stdev of daily returns)",
+      "window": "5 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "rv_21d",
+      "definition": "Realized volatility (stdev of daily returns)",
+      "window": "21 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "atr_14_pct",
+      "definition": "ATR(14) / Close",
+      "window": "14 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "volu_1d_z",
+      "definition": "Volume z-score vs 60-day mean",
+      "window": "1 day",
+      "normalization": "z-score over trailing 60 days"
+    },
+    {
+      "name": "volu_5d_z",
+      "definition": "Volume z-score vs 60-day mean",
+      "window": "5 days",
+      "normalization": "z-score over trailing 60 days"
+    },
+    {
+      "name": "dollar_volu_1d_z",
+      "definition": "Log-transformed dollar volume z-score",
+      "window": "1 day",
+      "normalization": "z-score over trailing 60 days"
+    },
+    {
+      "name": "hl_range_pct",
+      "definition": "(High - Low) / Close",
+      "window": "1 day",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "iv30",
+      "definition": "30-day ATM implied volatility",
+      "window": "today",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "iv_realized_spread",
+      "definition": "iv30 - rv_21d",
+      "window": "today",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "putcall_ratio",
+      "definition": "Put/Call ratio",
+      "window": "1 day",
+      "normalization": "z-score over trailing 60 days"
+    },
+    {
+      "name": "mkt_ret_1d",
+      "definition": "Market index return",
+      "window": "1 day",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "mkt_rv_21d",
+      "definition": "Market index realized volatility",
+      "window": "21 days",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "vix_level",
+      "definition": "VIX level",
+      "window": "today",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "vix_chg_1d",
+      "definition": "1-day change in VIX",
+      "window": "1 day",
+      "normalization": "z-score over trailing 252 days"
+    },
+    {
+      "name": "dow_sin",
+      "definition": "Sinusoidal encoding of day-of-week",
+      "window": "today",
+      "normalization": "none"
+    },
+    {
+      "name": "dow_cos",
+      "definition": "Cosine encoding of day-of-week",
+      "window": "today",
+      "normalization": "none"
+    },
+    {
+      "name": "pos_dir",
+      "definition": "Current position direction",
+      "window": "none",
+      "normalization": "none"
+    },
+    {
+      "name": "pos_size_pct",
+      "definition": "Position size as a percentage of max allowed",
+      "window": "none",
+      "normalization": "bounded [0, 1]"
+    },
+    {
+      "name": "pnl_daily_z",
+      "definition": "PnL z-score vs 60-day mean",
+      "window": "1 day",
+      "normalization": "z-score over trailing 60 days"
+    }
+  ]
+}

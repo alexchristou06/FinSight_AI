@@ -1,0 +1,20 @@
+# Core dependencies for news encoder module
+numpy>=1.20.0
+pandas>=1.5.0
+scikit-learn>=1.1.0
+joblib>=1.2.0
+
+# Transformer models (required for FinBERT sentiment + StudentImpactModel)
+transformers>=4.0.0
+torch>=1.9.0
+sentencepiece>=0.1.96
+
+# Optional: For advanced NLP features
+# nltk>=3.6.0
+# spacy>=3.0.0
+
+# Development dependencies
+# pytest>=7.0.0
+# mypy>=0.900
+# black>=22.0.0
+# flake8>=4.0.0
